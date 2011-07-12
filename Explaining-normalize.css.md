@@ -189,6 +189,10 @@ http://lists.w3.org/Archives/Public/public-svg-wg/2008JulSep/0339.html
 
 `*overflow: visible;` : Corrects inner spacing displayed oddly in IE6/7 (problems for both IE6/7 for inputs in tables)
 
+### table button, table input {}
+
+`*overflow: auto'` : IE6/7 has issues with the `*overflow: visible` fix when the elements are inside a table. The `input` elements other than those with `type` of `reset`, `button`, and `submit` will not be completely contained by table cells. This is the only solution that doesn't introduce other significant layout problems or inconsistencies with other browsers. However, it involves reverting back to displaying excess inner padding for these elements in IE6/7 when they are within `table`.
+
 ### button, input[type="button"], input[type="reset"], input[type="submit"] {}
 
 `cursor: pointer;` : Improves usability and consistency of cursor style between image-type 'input' and others
