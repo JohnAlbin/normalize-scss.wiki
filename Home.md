@@ -20,8 +20,6 @@
 
 * `display: none` : Addresses styling not present in FF3, S4/5, IE6/7/8/9
 
-* `visibility: hidden` : Ensures that content is also hidden from screenreaders, as per the [[HTML5 spec|http://dev.w3.org/html5/spec/Overview.html#the-hidden-attribute]]
-
 
 ## Base
 
@@ -152,6 +150,7 @@ Prevents `sub` and `sup` affecting line-height in all browsers. [[Source|http://
 ### nav ul, nav ol {}
 
 * `list-style: none` : 
+* `list-style-image: none` : A fix for an IE7 bug. Using `list-style:none` alone will not remove list images that are set on `ul`.
 
 
 ## Embedded content
