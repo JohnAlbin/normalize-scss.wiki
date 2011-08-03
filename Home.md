@@ -18,7 +18,7 @@
 
 ### [hidden] {}
 
-* `display: none` : Addresses styling not present in FF3, S4/5, IE6/7/8/9
+* `display: none` : Addresses styling not present in FF3, S4/5, IE7/8/9. No effect on IE6. This rule is separate from the previous one because otherwise IE8 (or any browser that doesn't understand one of the selectors) will drop the entire rule.
 
 
 ## Base
