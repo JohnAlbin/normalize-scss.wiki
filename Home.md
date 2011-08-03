@@ -29,8 +29,6 @@
 
 * `overflow-y: scroll` : Forces the display of a vertical scrollbar even on pages which are smaller than the viewport height. IE displays a vertical scrollbar irrespective of viewport height and this ensures that it also appears in non-IE. Doing this prevents what appears to be a horizontal shift of page content when a scrollbar appears on longer pages.
 
-* `-webkit-tap-highlight-color: rgba(0,0,0,0)` : Removes Android and iOS tap highlight color to prevent entire container being highlighted. Uses `rgba` because Android doesn't work with `transparent`.
-
 * `-webkit-text-size-adjust: 100%` : Prevents iOS text size adjust after orientation change, without disabling user zoom.
 
 * `-ms-text-size-adjust: 100%` : 
