@@ -223,11 +223,11 @@ Prevents `sub` and `sup` affecting line-height in all browsers. [[Source|http://
 
 * `-webkit-appearance: textfield` : Addresses appearance set to `searchfield` in Safari 5 and Chrome, without removing the benefits of search inputs (e.g. showing past searches).
 
-If the `-webkit-appearance` property value is not changed from `searchfield`:
+    If the `-webkit-appearance` property value is not changed from `searchfield`:
 
-...in WebKit on OSX/iOS you can't control font, padding, border, and background.
+    ...in WebKit on OSX/iOS you can't control font, padding, border, and background.
 
-...in WebKit on Windows you can't control border properly. It will apply `border-width` but will only show a border color (which cannot be controlled) for the outer 1px of that border.
+    ...in WebKit on Windows you can't control border properly. It will apply `border-width` but will only show a border color (which cannot be controlled) for the outer 1px of that border.
 
 * `-webkit-box-sizing: content-box` : Normalizes the box sizing, which is set to `border-box` in Safari 5 and Chrome but `content-box` in all other browsers.
 
