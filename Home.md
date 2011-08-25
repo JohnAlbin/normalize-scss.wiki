@@ -84,9 +84,9 @@
 
 ### pre, code, kbd, samp {}
 
-* `font-family: monospace, monospace` : Allows proper font-size control. [[Source|http://en.wikipedia.org/wiki/User:Davidgothberg/Test59]]
+* `font-family: monospace, serif` : Allows proper font-size control. [[Source|http://en.wikipedia.org/wiki/User:Davidgothberg/Test59]]
 
-* `_font-family: 'courier new', monospace` : Improves poor text-rendering of monospace in IE6.
+* `_font-family: 'courier new', serif` : Improves poor text-rendering of monospace in IE6.
 
 * `font-size: 1em` : Set font-size to be equal to ancestor's font-size.
 
