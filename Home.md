@@ -155,7 +155,7 @@ Prevents `sub` and `sup` affecting line-height in all browsers. [[Source|http://
 
 ### img {}
 
-* `border: 0` : Removes border when inside 'a' element in IE6/7/8/9.
+* `border: 0` : Removes border when inside 'a' element in IE6/7/8/9 and Firefox 3.*
 
 * `-ms-interpolation-mode: bicubic` : Improves image quality when scaled in IE7. It is on by default in IE8 and is not implemented in IE6. [[More info|http://code.flickr.com/blog/2008/11/12/on-ui-quality-the-little-things-client-side-image-resizing/]]
  
