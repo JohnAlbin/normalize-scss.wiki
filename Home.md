@@ -179,6 +179,8 @@ Prevents `sub` and `sup` affecting line-height in all browsers. [[Source|http://
 
 ### fieldset {}
 
+* `border: 1px solid #c0c0c0` : Addresses IE rendering rounded corners on `fieldset` by default, and inconsistent rendering of the border width, color, and joining in other browsers.
+
 * `margin: 0 2px` : 
 
 * `padding: 0.35em 0.625em 0.75em` : 
