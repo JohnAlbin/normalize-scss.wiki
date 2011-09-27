@@ -203,7 +203,7 @@ Prevents `sub` and `sup` affecting line-height in all browsers. [[Source|http://
 
 ### button, input {}
 
-* `line-height: normal` : Addresses FF3/4 setting line-height using !important in the UA stylesheet.
+* `line-height: normal` : FF3/4 sets line-height using !important in the UA stylesheet. This declaration is to set all other browsers to match the FF3/4 style.
 
 ### button, input[type="button"], input[type="reset"], input[type="submit"] {}
 
