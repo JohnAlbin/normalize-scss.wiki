@@ -43,14 +43,6 @@
 
 ## Links
 
-### a {}
-
-* `color: #00e` : Apply modern default link color to IE6/7.
-
-### a:visited {}
-
-* `color: #551a8b` : Apply modern default visited link color to IE6/7.
-
 ### a:focus {}
 
 * `outline: thin dotted` : WebKit on OSX uses a focus halo of a fixed color (usually blue). Chrome on Windows uses an orange outline. Neither of these outlines change with link or background color and people frequently look to remove it with `:focus {outline:0;}`. They are also different from the focus outline used by other browsers on Windows or OSX. To improve consistency and avoid either having: a fixed focus style that can clash quite badly or be nearly invisible in certain designs; or removing an important accessibility aide, the outline is normalized to thin and dotted with no fixed color.
@@ -137,9 +129,9 @@ Prevents `sub` and `sup` affecting line-height in all browsers. [[Source|http://
 
 ### ul, ol {}
 
-* `margin: 1em 0` : 
+* `margin-left: 0` : Remove default left margin in IE6/7
 
-* `padding: 0 0 0 40px` : 
+* `padding: 0 0 0 40px` : Set the left padding to match modern browser default and ensure that bullets remain visible in IE6/7
 
 ### dd {}
 
