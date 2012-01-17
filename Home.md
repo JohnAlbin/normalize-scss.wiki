@@ -181,6 +181,10 @@ Prevents `sub` and `sup` affecting line-height in all browsers. [[Source|http://
 
 * `border: 0` : Corrects `color` not being inherited in IE6/7/8/9.
 
+* `padding: 0` : Remove default 2px horizontal padding.
+
+* `white-space: normal` : Allow legend text to wrap in FF3.
+
 * `*margin-left: -7px` : Corrects alignment displayed oddly in IE6/7.
 
 ### button, input, select, textarea {}
@@ -208,7 +212,9 @@ Prevents `sub` and `sup` affecting line-height in all browsers. [[Source|http://
 ### input[type="checkbox"], input[type="radio"] {}
 
 * `box-sizing: border-box` : Normalizes the box sizing, which is set to `content-box` in IE8/9 but `border-box` in all other browsers.
+
 * `padding: 0` : Corrects excess space around these inputs in IE8/9 and matches Firefox's UA style sheet setting of `padding: 0 !important`.
+
 * `*width: 13px; *height: 13px` : Corrects excess space around these inputs in IE7 by setting explicit dimensions. IE6 remains unaffected.
 
 ### input[type="search"] {}
@@ -230,6 +236,10 @@ Prevents `sub` and `sup` affecting line-height in all browsers. [[Source|http://
 ### input[type="search"]::-webkit-search-decoration {}
 
 * `-webkit-appearance: none` : Remove excess inner padding that appears in Safari 5 and Chrome on OSX once the search input appearance has been changed to `textfield`.
+
+### input[type="search"]::-webkit-search-cancel-button {}
+
+* `-webkit-appearance: none` : Remove the search input cancel button from Safari 5 and Chrome on OSX once the search input appearance has been changed to `textfield`. This pseudo-element is not present in other UAs.
 
 ### button::-moz-focus-inner, input::-moz-focus-inner {}
 
