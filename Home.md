@@ -208,7 +208,8 @@ Prevents `sub` and `sup` affecting line-height in all browsers. [[Source|http://
 ### input[type="checkbox"], input[type="radio"] {}
 
 * `box-sizing: border-box` : Normalizes the box sizing, which is set to `content-box` in IE8/9 but `border-box` in all other browsers.
-* `padding: 0` : Corrects excess space around these inputs in IE8/9 and matches Firefox's UA style sheet setting of `padding: 0 !important`. However, this does not effect the excess space in IE6/7.
+* `padding: 0` : Corrects excess space around these inputs in IE8/9 and matches Firefox's UA style sheet setting of `padding: 0 !important`.
+* `*width: 13px; *height: 13px` : Corrects excess space around these inputs in IE7 by setting explicit dimensions. IE6 remains unaffected.
 
 ### input[type="search"] {}
 
