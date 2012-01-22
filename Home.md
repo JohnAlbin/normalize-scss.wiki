@@ -27,19 +27,17 @@
 
 * `font-size: 100%` : Corrects text resizing oddly in IE6/7 when body font-size is set using `em` units.
 
-* `overflow-y: scroll` : Forces the display of a vertical scrollbar even on pages which are smaller than the viewport height. IE displays a vertical scrollbar irrespective of viewport height and this ensures that it also appears in non-IE. Doing this prevents what appears to be a horizontal shift of page content when a scrollbar appears on longer pages.
-
 * `-webkit-text-size-adjust: 100%` : Prevents iOS text size adjust after orientation change, without disabling user zoom.
 
 * `-ms-text-size-adjust: 100%` : 
 
+### html, button, input, select, textarea {}
+
+* `font-family: sans-serif` : Setting the font-family on body and various form elements ensures font-family consistency between body copy, textarea, and other form elements. Using the sans-serif value will most likely mean Helvetica as the default font for Mac and Arial for Windows.
+
 ### body {}
 
 * `margin: 0` : Removes margin in all browsers and addresses margins handled incorrectly in IE6/7.
-
-### body, button, input, select, textarea {}
-
-* `font-family: sans-serif` : Setting the font-family on body and various form elements ensures font-family consistency between body copy, textarea, and other form elements. Using the sans-serif value will most likely mean Helvetica as the default font for Mac and Arial for Windows.
 
 ## Links
 
@@ -233,13 +231,9 @@ Prevents `sub` and `sup` affecting line-height in all browsers. [[Source|http://
 
 * `box-sizing: content-box` : Future-proofing.
 
-### input[type="search"]::-webkit-search-decoration {}
+### input[type="search"]::-webkit-search-decoration, input[type="search"]::-webkit-search-cancel-button {}
 
-* `-webkit-appearance: none` : Remove excess inner padding that appears in Safari 5 and Chrome on OSX once the search input appearance has been changed to `textfield`.
-
-### input[type="search"]::-webkit-search-cancel-button {}
-
-* `-webkit-appearance: none` : Remove the search input cancel button from Safari 5 and Chrome on OSX once the search input appearance has been changed to `textfield`. This pseudo-element is not present in other UAs.
+* `-webkit-appearance: none` : Remove excess inner padding that appears in Safari 5 and Chrome on OSX once the search input appearance has been changed to `textfield`. Remove the search input cancel button from Safari 5 and Chrome on OSX once the search input appearance has been changed to `textfield`. This pseudo-element is not present in other UAs.
 
 ### button::-moz-focus-inner, input::-moz-focus-inner {}
 
