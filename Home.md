@@ -52,7 +52,7 @@
 
 ## Typography
 
-### h1, h2, h3, h4, h5, h6
+### h1, h2, h3, h4, h5, h6 {}
 
 * Normalize the `font-size` and `margin`. IE6/7 does not derive heading font sizes or margins from the base `font-size` (i.e., not set in `em` units). Modern browsers alter the `font-size` of `h1`'s that are nested within `section` and `articles`. By normalizing the styles both of these issues are avoided.
 
@@ -211,7 +211,7 @@ Prevents `sub` and `sup` affecting line-height in all browsers. [[Source|http://
 
 * `*overflow: visible` : Corrects inner spacing displayed oddly in IE7. Doesn't effect IE6; there doesn't seem to be a way to apply it to IE6 (without using a class) and avoid triggering a serious bug in text `input`'s. This style, when applied to text inputs in IE6/7, causes them to expand as more content is written into them. This happens even if there is a fixed width applied. If you need to fix the excess inner-spacing bug on `button` and clickable inputs in IE6, then apply this style using a class that is used specifically to style those types of elements.
 
-### button[disabled], input[disabled]
+### button[disabled], input[disabled] {}
 
 * `cursor: default` : Re-set the cursor on disabled form inputs.
 
