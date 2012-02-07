@@ -142,7 +142,7 @@ Prevents `sub` and `sup` affecting line-height in all browsers. [[Source|http://
 ### nav ul, nav ol {}
 
 * `list-style: none` : 
-* `list-style-image: none` : A fix for an IE7 bug. Using `list-style:none` alone will not remove list images that are set on `ul`.
+* `list-style-image: none` : A fix for an IE7 bug. Using `list-style:none` alone will not remove list images that are set on `ul` inside `nav`.
 
 
 ## Embedded content
