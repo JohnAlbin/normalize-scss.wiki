@@ -54,7 +54,7 @@
 
 ### h1, h2, h3, h4, h5, h6 {}
 
-* Normalize the `font-size` and `margin`. IE6/7 does not derive heading font sizes or margins from the base `font-size` (i.e., not set in `em` units). Modern browsers alter the `font-size` of `h1`'s that are nested within `section` and `articles`. By normalizing the styles both of these issues are avoided.
+* Normalize the `font-size` and `margin`. IE6/7 do not derive heading font sizes or margins from the ancestral `font-size` (i.e., not set in `em` units) but set them in `pt` units. Modern browsers alter the `font-size` of `h1`'s that are nested within `section` and `articles`. By normalizing the styles both of these issues are avoided.
 
 ### abbr[title] {}
 
@@ -75,6 +75,10 @@
 ### mark {}
 
 * `background: #ff0; color: #000` : Addresses styling not present in IE6/7/8/9.
+
+### p, pre {}
+
+* `margin: 1em 0` : Addresses the fact that IE6/7 do not set the margins in `em` units. This is contrary to the HTML5 recommendations and to the defaults of modern browsers.
 
 ### pre, code, kbd, samp {}
 
@@ -129,15 +133,17 @@ Prevents `sub` and `sup` affecting line-height in all browsers. [[Source|http://
 
 ## Lists
 
-### ul, ol {}
+### dl, menu, ol, ul {}
 
-* `margin-left: 0` : Remove default left margin in IE6/7
-
-* `padding: 0 0 0 40px` : Set the left padding to match modern browser default and ensure that bullets remain visible in IE6/7
+* `margin: 1em 0` : The margin of lists in IE6/7 is set using 'pt' units rather than being relative to the ancestral font-size. This is contrary to the HTML5 spec and other modern browsers. Furthermore, IE6/7 apply a left margin by default to `ol` and `ul`. This normalization corrects both issues.
 
 ### dd {}
 
-* `margin: 0 0 0 40px` : 
+* `margin: 0 0 0 40px` : Corrects the difference between IE6/7 and modern browsers. By default, the left margin is `30px` in IE6/7.
+
+### menu, ul, ol {}
+
+* `padding: 0 0 0 40px` : Set the left padding to match modern browser default and ensure that bullets remain visible in IE6/7
 
 ### nav ul, nav ol {}
 
