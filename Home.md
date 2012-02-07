@@ -2,7 +2,7 @@
 
 ## HTML5 display definitions
 
-### article, ...section {}
+### article, ...summary {}
 
 * `display: block` : Corrects block display not defined for these elements in IE6/7/8/9 & FF3.
 
