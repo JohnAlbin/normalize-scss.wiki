@@ -10,7 +10,7 @@
 
 * `display: inline-block` : Corrects inline-block display not defined in Firefox < 3.5.
 
-* `*display: inline; *zoom: 1` : Corrects inline-block display not defined in IE7/8/9.
+* `*display: inline; *zoom: 1` : Corrects inline-block display not defined in IE6/7.
 
 ### audio:not([controls]) {}
 
