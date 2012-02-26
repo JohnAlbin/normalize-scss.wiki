@@ -37,7 +37,7 @@
 
 ### body {}
 
-* `margin: 0` : Removes margin in all browsers and addresses margins handled incorrectly in IE6/7.
+* `margin: 0` : Removes margin in all browsers and addresses margins handled incorrectly in IE6/7. The modern browser default is for an `8px` margin, but this is not considered to be a practical starting point in an author's CSS.
 
 ## Links
 
