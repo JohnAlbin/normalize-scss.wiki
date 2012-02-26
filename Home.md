@@ -1,4 +1,4 @@
-# Explaining normalize.css
+# Normalize.css docs
 
 ## HTML5 display definitions
 
