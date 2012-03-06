@@ -16,6 +16,8 @@
 
 * `display: none` : Modern browsers with support for `audio` will not display `audio` elements that do not have controls. Because the previous rule displays `audio` elements, this rule is needed to ensure that Firefox 3/4/5, Safari 4, and Opera will hide `audio` elements that do not have controls. Chrome, Safari 5, and IE9 will never display `audio` elements that lack the `controls` attribute.
 
+* `height: 0` : iOS5 leaves excess height on `audio` elements without controls. This declaration removes it.
+
 ### [hidden] {}
 
 * `display: none` : Addresses styling not present in FF3, S4/5, IE7/8/9. No effect on IE6. This rule is separate from the previous one because otherwise IE8 (or any browser that doesn't understand one of the selectors) will drop the entire rule.
