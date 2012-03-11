@@ -255,7 +255,7 @@ Prevents `sub` and `sup` affecting line-height in all browsers. [[Source|http://
 
 * `border: 0; padding: 0` : Removes inner padding and border from FF3/4.
 
-### textarea {} ###
+### textarea {}
 
 * `overflow: auto` : Removes default vertical scrollbar on empty textarea in IE6/7/8/9.
 
