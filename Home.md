@@ -257,6 +257,7 @@ Prevents `sub` and `sup` affecting line-height in all browsers. [[Source|http://
 
 ### textarea {}
 
+
 * `overflow: auto` : Removes default vertical scrollbar on empty textarea in IE6/7/8/9.
 
 * `vertical-align: top` : Improves readability and alignment in all browsers when accompanied by `label` text.
