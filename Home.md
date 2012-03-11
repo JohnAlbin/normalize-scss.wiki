@@ -261,14 +261,6 @@ Prevents `sub` and `sup` affecting line-height in all browsers. [[Source|http://
 
 * `vertical-align: top` : Improves readability and alignment in all browsers when accompanied by `label` text.
 
-### :-moz-placeholder {}
-
-* `color: #a9a9a9` : Firefox does not set a placeholder text color. This normalizes it to match Chrome's.
-
-### :focus::-webkit-input-placeholder {}
-
-* `color: transparent` : Hides the placeholder text on focus in WebKit. Safari on OSX Lion and Chrome do not hide the placeholder until the user starts typing. Other browsers hide it on focus.
-
 
 ## Tables
 
