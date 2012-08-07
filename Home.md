@@ -1,16 +1,8 @@
 # Normalize.css docs
 
+Normalize.css comes with inline documentation. What follows is extended documentation about parts of normalize.css that merit additional detail and explanation.
+
 ## HTML5 display definitions
-
-### article, ...summary {}
-
-* `display: block` : Corrects block display not defined for these elements in IE6/7/8/9 & FF3.
-
-### audio, canvas, video {}
-
-* `display: inline-block` : Corrects inline-block display not defined in Firefox < 3.5.
-
-* `*display: inline; *zoom: 1` : Corrects inline-block display not defined in IE6/7.
 
 ### audio:not([controls]) {}
 
@@ -27,12 +19,6 @@
 
 ### html {}
 
-* `font-size: 100%` : Corrects text resizing oddly in IE6/7 when body font-size is set using `em` units.
-
-* `-webkit-text-size-adjust: 100%` : Prevents iOS text size adjust after orientation change, without disabling user zoom.
-
-* `-ms-text-size-adjust: 100%` : 
-
 ### html, button, input, select, textarea {}
 
 * `font-family: sans-serif` : Setting the font-family on body and various form elements ensures font-family consistency between body copy, textarea, and other form elements. Using the sans-serif value will most likely mean Helvetica as the default font for Mac and Arial for Windows.
@@ -40,6 +26,7 @@
 ### body {}
 
 * `margin: 0` : Removes margin in all browsers and addresses margins handled incorrectly in IE6/7. The modern browser default is for an `8px` margin, but this is not considered to be a practical starting point in an author's CSS.
+
 
 ## Links
 
@@ -62,33 +49,9 @@
 
 * `border-bottom: 1px dotted` : Addresses styling not present in IE7/8/9, S5, Chrome. By not specifying a border color it defaults to the text color it inherits.
 
-### b, strong {}
-
-* `font-weight: bold` : Addresses style set to 'bolder' in FF3/4, S4/5, Chrome.
-
-### blockquote {}
-
-* `margin: 1em 40px` : Normalize blockquote margins, which differ between modern browsers and IE6/7.
-
-### dfn {}
-
-* `font-style: italic` : Addresses styling not present in S5, Chrome.
-
-### mark {}
-
-* `background: #ff0; color: #000` : Addresses styling not present in IE6/7/8/9.
-
-### p, pre {}
-
-* `margin: 1em 0` : Addresses the fact that IE6/7 do not set the margins in `em` units. This is contrary to the HTML5 recommendations and to the defaults of modern browsers.
-
 ### pre, code, kbd, samp {}
 
 * `font-family: monospace, serif` : Allows proper font-size control. [[Source|http://en.wikipedia.org/wiki/User:Davidgothberg/Test59]]
-
-* `_font-family: 'courier new', serif` : Improves poor text-rendering of monospace in IE6.
-
-* `font-size: 1em` : Set font-size to be equal to ancestor's font-size.
 
 ### pre {}
 
@@ -98,19 +61,11 @@
 
 * `word-wrap: break-word` : ...this property allows long words to be broken and wrap onto the next line in IE6/7.
 
-### q {}
-
-* `quotes: none` : Remove CSS quotes as they are not supported in IE6/7.
-
 ### q:before, q:after {}
 
 * `content: ""` : Replace pseudo-element content with an empty string. This is needed because Safari 4 does not support the `quotes` property, or a `none` value for the `content` property, and will otherwise display quotes as generated content in pseudo-elements.
 
 * `content: none` : Display no pseudo-element content if the browser supports the `none` value.
-
-### small {}
-
-* `font-size: 75%` : 
 
 ### sub, sup {}
 
@@ -139,17 +94,8 @@ Prevents `sub` and `sup` affecting line-height in all browsers. [[Source|http://
 
 * `margin: 1em 0` : The margin of lists in IE6/7 is set using 'pt' units rather than being relative to the ancestral font-size. This is contrary to the HTML5 spec and other modern browsers. Furthermore, IE6/7 apply a left margin by default to `ol` and `ul`. This normalization corrects both issues.
 
-### dd {}
-
-* `margin: 0 0 0 40px` : Corrects the difference between IE6/7 and modern browsers. By default, the left margin is `30px` in IE6/7.
-
-### menu, ul, ol {}
-
-* `padding: 0 0 0 40px` : Set the left padding to match modern browser default and ensure that bullets remain visible in IE6/7
-
 ### nav ul, nav ol {}
 
-* `list-style: none` : 
 * `list-style-image: none` : A fix for an IE7 bug. Using `list-style:none` alone will not remove list images that are set on `ul` inside `nav`.
 
 
@@ -157,55 +103,14 @@ Prevents `sub` and `sup` affecting line-height in all browsers. [[Source|http://
 
 ### img {}
 
-* `border: 0` : Removes border when inside 'a' element in IE6/7/8/9 and Firefox 3.*
-
-* `-ms-interpolation-mode: bicubic` : Improves image quality when scaled in IE7. It is on by default in IE8 and is not implemented in IE6. [[More info|http://code.flickr.com/blog/2008/11/12/on-ui-quality-the-little-things-client-side-image-resizing/]]
+* `-ms-interpolation-mode: bicubic` : Improves image quality when scaled in IE7. It is on by default in IE8 and is not implemented in IE6. [More info](http://code.flickr.com/blog/2008/11/12/on-ui-quality-the-little-things-client-side-image-resizing/)
  
 ### svg:not(:root) {}
 
-* `overflow: hidden` : Corrects overflow not being hidden in IE9. Earlier versions of IE don't support SVG, so we can safely use the `:not()` and `:root` selectors that modern browsers use in the default UA stylesheets to apply this style. [[SVG Mailing List discussion|http://lists.w3.org/Archives/Public/public-svg-wg/2008JulSep/0339.html]]
-
-
-## Figures
-
-### figure {}
-
-* `margin: 0` : Addresses margin not present in IE6/7/8/9, S5, O11.
+* `overflow: hidden` : Corrects overflow not being hidden in IE9. Earlier versions of IE don't support SVG, so we can safely use the `:not()` and `:root` selectors that modern browsers use in the default UA stylesheets to apply this style. [SVG Mailing List discussion](http://lists.w3.org/Archives/Public/public-svg-wg/2008JulSep/0339.html)
 
 
 ## Forms
-
-### form {}
-
-* `margin: 0` : Corrects margin displayed oddly in IE6/7.
-
-### fieldset {}
-
-* `border: 1px solid #c0c0c0` : Addresses IE rendering rounded corners on `fieldset` by default, and inconsistent rendering of the border width, color, and joining in other browsers.
-
-* `margin: 0 2px` : 
-
-* `padding: 0.35em 0.625em 0.75em` : 
-
-### legend {}
-
-* `border: 0` : Corrects `color` not being inherited in IE6/7/8/9.
-
-* `padding: 0` : Remove default 2px horizontal padding.
-
-* `white-space: normal` : Allow legend text to wrap in FF3.
-
-* `*margin-left: -7px` : Corrects alignment displayed oddly in IE6/7.
-
-### button, input, select, textarea {}
-
-* `font-size: 100%` : Corrects font size not being inherited in all browsers.
-
-* `margin: 0` : Addresses margins set differently in IE6/7, F3/4, S5, Chrome.
-
-* `vertical-align: baseline` : Produces best looking alignment in modern browsers.
-
-* `*vertical-align: middle` : Improves appearance in IE6/7 to more closely match baseline value position in other browsers.
 
 ### button, input {}
 
@@ -218,18 +123,6 @@ Prevents `sub` and `sup` affecting line-height in all browsers. [[Source|http://
 * `-webkit-appearance: button` : Corrects inability to style clickable 'input' types in iOS.
 
 * `*overflow: visible` : Corrects inner spacing displayed oddly in IE7. Doesn't effect IE6; there doesn't seem to be a way to apply it to IE6 (without using a class) and avoid triggering a serious bug in text `input`'s. This style, when applied to text inputs in IE6/7, causes them to expand as more content is written into them. This happens even if there is a fixed width applied. If you need to fix the excess inner-spacing bug on `button` and clickable inputs in IE6, then apply this style using a class that is used specifically to style those types of elements.
-
-### button[disabled], input[disabled] {}
-
-* `cursor: default` : Re-set the cursor on disabled form inputs.
-
-### input[type="checkbox"], input[type="radio"] {}
-
-* `box-sizing: border-box` : Normalizes the box sizing, which is set to `content-box` in IE8/9 but `border-box` in all other browsers.
-
-* `padding: 0` : Corrects excess space around these inputs in IE8/9 and matches Firefox's UA style sheet setting of `padding: 0 !important`.
-
-* `*width: 13px; *height: 13px` : Corrects excess space around these inputs in IE7 by setting explicit dimensions. IE6 remains unaffected.
 
 ### input[type="search"] {}
 
@@ -250,22 +143,3 @@ Prevents `sub` and `sup` affecting line-height in all browsers. [[Source|http://
 ### input[type="search"]::-webkit-search-decoration, input[type="search"]::-webkit-search-cancel-button {}
 
 * `-webkit-appearance: none` : Remove excess inner padding that appears in Safari 5 and Chrome on OSX once the search input appearance has been changed to `textfield`. Remove the search input cancel button from Safari 5 and Chrome on OSX once the search input appearance has been changed to `textfield`. This pseudo-element is not present in other UAs.
-
-### button::-moz-focus-inner, input::-moz-focus-inner {}
-
-* `border: 0; padding: 0` : Removes inner padding and border from FF3/4.
-
-<h3>textarea {}</h3>
-
-* `overflow: auto` : Removes default vertical scrollbar on empty textarea in IE6/7/8/9.
-
-* `vertical-align: top` : Improves readability and alignment in all browsers when accompanied by `label` text.
-
-
-## Tables
-
-### table {}
-
-* `border-collapse: collapse` : 
-
-* `border-spacing: 0` : 
