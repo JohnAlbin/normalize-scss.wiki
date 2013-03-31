@@ -1,6 +1,6 @@
 # Normalize.css docs
 
-Normalize.css comes with inline documentation. What follows is extended documentation about parts of normalize.css that merit additional detail and explanation.
+Normalize.css comes with inline documentation. What follows is extended documentation about parts of **normalize.css v1** that merit additional detail and explanation.
 
 ## HTML5 display definitions
 
