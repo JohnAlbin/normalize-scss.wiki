@@ -1,7 +1,3 @@
-# Normalize.css docs
-
-Welcome to the normalize-scss wiki!
-
 Installation and usage instructions can be found in the project README: https://github.com/JohnAlbin/normalize-scss
 
 ## Compass' Browser Support module
